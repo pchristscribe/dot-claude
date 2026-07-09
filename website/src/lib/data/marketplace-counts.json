@@ -1,0 +1,546 @@
+{
+  "repoCount": 108,
+  "totalSkills": 13759,
+  "repos": [
+    {
+      "name": "sickn33-antigravity-awesome-skills",
+      "displayName": "Sickn33 Antigravity Awesome Skills",
+      "skillCount": 5366
+    },
+    {
+      "name": "claude-code-plugins-plus-skills",
+      "displayName": "Claude Code Plugins Plus Skills",
+      "skillCount": 3540
+    },
+    {
+      "name": "davila7-templates",
+      "displayName": "Davila7 Templates",
+      "skillCount": 868
+    },
+    {
+      "name": "awesome-claude-skills",
+      "displayName": "Awesome Claude Skills",
+      "skillCount": 864
+    },
+    {
+      "name": "alirezarezvani-claude-skills",
+      "displayName": "Alirezarezvani Claude Skills",
+      "skillCount": 345
+    },
+    {
+      "name": "buildwithclaude",
+      "displayName": "Buildwithclaude",
+      "skillCount": 336
+    },
+    {
+      "name": "affaan-everything-claude",
+      "displayName": "Affaan Everything Claude",
+      "skillCount": 271
+    },
+    {
+      "name": "athola-night-market",
+      "displayName": "Athola Night Market",
+      "skillCount": 197
+    },
+    {
+      "name": "wshobson-agents",
+      "displayName": "Wshobson Agents",
+      "skillCount": 155
+    },
+    {
+      "name": "claude-scientific-skills",
+      "displayName": "Claude Scientific Skills",
+      "skillCount": 147
+    },
+    {
+      "name": "levnikolaevich-claude-code-skills",
+      "displayName": "Levnikolaevich Claude Code Skills",
+      "skillCount": 137
+    },
+    {
+      "name": "madappgang-claude-code",
+      "displayName": "Madappgang Claude Code",
+      "skillCount": 131
+    },
+    {
+      "name": "giuseppe-developer-kit",
+      "displayName": "Giuseppe Developer Kit",
+      "skillCount": 123
+    },
+    {
+      "name": "trailofbits-skills",
+      "displayName": "Trailofbits Skills",
+      "skillCount": 74
+    },
+    {
+      "name": "manutej-luxor-marketplace",
+      "displayName": "Manutej Luxor Marketplace",
+      "skillCount": 67
+    },
+    {
+      "name": "jeffallan-claude-skills",
+      "displayName": "Jeffallan Claude Skills",
+      "skillCount": 66
+    },
+    {
+      "name": "phuryn-pm-skills",
+      "displayName": "Phuryn Pm Skills",
+      "skillCount": 65
+    },
+    {
+      "name": "daymade-skills",
+      "displayName": "Daymade Skills",
+      "skillCount": 64
+    },
+    {
+      "name": "neolab-context-kit",
+      "displayName": "Neolab Context Kit",
+      "skillCount": 63
+    },
+    {
+      "name": "gmickel-marketplace",
+      "displayName": "Gmickel Marketplace",
+      "skillCount": 59
+    },
+    {
+      "name": "worldbuilding-skills",
+      "displayName": "Worldbuilding Skills",
+      "skillCount": 52
+    },
+    {
+      "name": "rohitg00-claude-code-toolkit",
+      "displayName": "Rohitg00 Claude Code Toolkit",
+      "skillCount": 40
+    },
+    {
+      "name": "EveryInc-compound",
+      "displayName": "EveryInc Compound",
+      "skillCount": 39
+    },
+    {
+      "name": "actionbook-rust-skills",
+      "displayName": "Actionbook Rust Skills",
+      "skillCount": 38
+    },
+    {
+      "name": "secondsky-sap-skills",
+      "displayName": "Secondsky Sap Skills",
+      "skillCount": 37
+    },
+    {
+      "name": "skillsforge",
+      "displayName": "Skillsforge",
+      "skillCount": 37
+    },
+    {
+      "name": "aaronontheweb-dotnet-skills",
+      "displayName": "Aaronontheweb Dotnet Skills",
+      "skillCount": 35
+    },
+    {
+      "name": "p47phoenix-plugins",
+      "displayName": "P47phoenix Plugins",
+      "skillCount": 33
+    },
+    {
+      "name": "akin-ozer-devops",
+      "displayName": "Akin Ozer Devops",
+      "skillCount": 31
+    },
+    {
+      "name": "claude-plugins-official",
+      "displayName": "Claude Plugins Official",
+      "skillCount": 29
+    },
+    {
+      "name": "skillcreatorai-awesome-agent-skills",
+      "displayName": "Skillcreatorai Awesome Agent Skills",
+      "skillCount": 27
+    },
+    {
+      "name": "trailofbits-skills-curated",
+      "displayName": "Trailofbits Skills Curated",
+      "skillCount": 27
+    },
+    {
+      "name": "sangrokjung-claude-forge",
+      "displayName": "Sangrokjung Claude Forge",
+      "skillCount": 24
+    },
+    {
+      "name": "onmax-nuxt-skills",
+      "displayName": "Onmax Nuxt Skills",
+      "skillCount": 21
+    },
+    {
+      "name": "claude-mem",
+      "displayName": "Claude Mem",
+      "skillCount": 19
+    },
+    {
+      "name": "henkisdabro-marketplace",
+      "displayName": "Henkisdabro Marketplace",
+      "skillCount": 19
+    },
+    {
+      "name": "mhattingpete-skills",
+      "displayName": "Mhattingpete Skills",
+      "skillCount": 18
+    },
+    {
+      "name": "team-attention-plugins",
+      "displayName": "Team Attention Plugins",
+      "skillCount": 18
+    },
+    {
+      "name": "anthropic-agent-skills",
+      "displayName": "Anthropic Agent Skills",
+      "skillCount": 17
+    },
+    {
+      "name": "skillcreatorai-agent-skills",
+      "displayName": "Skillcreatorai Agent Skills",
+      "skillCount": 17
+    },
+    {
+      "name": "expo-skills",
+      "displayName": "Expo Skills",
+      "skillCount": 16
+    },
+    {
+      "name": "hashicorp-agent-skills",
+      "displayName": "Hashicorp Agent Skills",
+      "skillCount": 16
+    },
+    {
+      "name": "jayzeedesign-awesome-claude",
+      "displayName": "Jayzeedesign Awesome Claude",
+      "skillCount": 16
+    },
+    {
+      "name": "muratcankoylan-agent-skills",
+      "displayName": "Muratcankoylan Agent Skills",
+      "skillCount": 16
+    },
+    {
+      "name": "ananddtyagi-marketplace",
+      "displayName": "Ananddtyagi Marketplace",
+      "skillCount": 14
+    },
+    {
+      "name": "obra-superpowers",
+      "displayName": "Obra Superpowers",
+      "skillCount": 14
+    },
+    {
+      "name": "taches-cc-resources",
+      "displayName": "Taches Cc Resources",
+      "skillCount": 12
+    },
+    {
+      "name": "devgom-marketplace",
+      "displayName": "Devgom Marketplace",
+      "skillCount": 11
+    },
+    {
+      "name": "claude-code-plugins",
+      "displayName": "Claude Code Plugins",
+      "skillCount": 10
+    },
+    {
+      "name": "interstellar-code-claud-skills",
+      "displayName": "Interstellar Code Claud Skills",
+      "skillCount": 10
+    },
+    {
+      "name": "slavingia-skills",
+      "displayName": "Slavingia Skills",
+      "skillCount": 10
+    },
+    {
+      "name": "vercel-agent-skills",
+      "displayName": "Vercel Agent Skills",
+      "skillCount": 9
+    },
+    {
+      "name": "danielscholl-sdlc",
+      "displayName": "Danielscholl Sdlc",
+      "skillCount": 8
+    },
+    {
+      "name": "libukai-awesome-agent-skills",
+      "displayName": "Libukai Awesome Agent Skills",
+      "skillCount": 8
+    },
+    {
+      "name": "understand-anything",
+      "displayName": "Understand Anything",
+      "skillCount": 8
+    },
+    {
+      "name": "ahmedasmar-devops-skills",
+      "displayName": "Ahmedasmar Devops Skills",
+      "skillCount": 6
+    },
+    {
+      "name": "anthropic-life-sciences",
+      "displayName": "Anthropic Life Sciences",
+      "skillCount": 6
+    },
+    {
+      "name": "georgeguimaraes-elixir",
+      "displayName": "Georgeguimaraes Elixir",
+      "skillCount": 6
+    },
+    {
+      "name": "othmanadi-planning",
+      "displayName": "Othmanadi Planning",
+      "skillCount": 6
+    },
+    {
+      "name": "ykdojo-tips",
+      "displayName": "Ykdojo Tips",
+      "skillCount": 6
+    },
+    {
+      "name": "numman-ali-skills",
+      "displayName": "Numman Ali Skills",
+      "skillCount": 5
+    },
+    {
+      "name": "sivalabs-marketplace",
+      "displayName": "Sivalabs Marketplace",
+      "skillCount": 5
+    },
+    {
+      "name": "bradleygolden-elixir",
+      "displayName": "Bradleygolden Elixir",
+      "skillCount": 4
+    },
+    {
+      "name": "hashi-terraform-skills",
+      "displayName": "Hashi Terraform Skills",
+      "skillCount": 4
+    },
+    {
+      "name": "kfly8-cpan-plugins",
+      "displayName": "Kfly8 Cpan Plugins",
+      "skillCount": 3
+    },
+    {
+      "name": "sawyerhood-mart",
+      "displayName": "Sawyerhood Mart",
+      "skillCount": 2
+    },
+    {
+      "name": "skill-seekers",
+      "displayName": "Skill Seekers",
+      "skillCount": 2
+    },
+    {
+      "name": "zai-coding-plugins",
+      "displayName": "Zai Coding Plugins",
+      "skillCount": 2
+    },
+    {
+      "name": "automazeio-ccpm",
+      "displayName": "Automazeio Ccpm",
+      "skillCount": 1
+    },
+    {
+      "name": "blader-humanizer",
+      "displayName": "Blader Humanizer",
+      "skillCount": 1
+    },
+    {
+      "name": "francyjg-agent-skill-creator",
+      "displayName": "Francyjg Agent Skill Creator",
+      "skillCount": 1
+    },
+    {
+      "name": "hardikpandya-stop-slop",
+      "displayName": "Hardikpandya Stop Slop",
+      "skillCount": 1
+    },
+    {
+      "name": "kenryu42-safety-net",
+      "displayName": "Kenryu42 Safety Net",
+      "skillCount": 1
+    },
+    {
+      "name": "mvanhorn-last30days-skill",
+      "displayName": "Mvanhorn Last30days Skill",
+      "skillCount": 1
+    },
+    {
+      "name": "pbakaus-impeccable",
+      "displayName": "Pbakaus Impeccable",
+      "skillCount": 1
+    },
+    {
+      "name": "sawyerhood-dev-browser",
+      "displayName": "Sawyerhood Dev Browser",
+      "skillCount": 1
+    },
+    {
+      "name": "abubakarsiddik31-claude-skills",
+      "displayName": "Abubakarsiddik31 Claude Skills",
+      "skillCount": 0
+    },
+    {
+      "name": "agentskills-agentskills",
+      "displayName": "Agentskills Agentskills",
+      "skillCount": 0
+    },
+    {
+      "name": "alvinunreal-awesome-claude",
+      "displayName": "Alvinunreal Awesome Claude",
+      "skillCount": 0
+    },
+    {
+      "name": "auto-claude",
+      "displayName": "Auto Claude",
+      "skillCount": 0
+    },
+    {
+      "name": "behisecc-awesome-claude-skills",
+      "displayName": "Behisecc Awesome Claude Skills",
+      "skillCount": 0
+    },
+    {
+      "name": "brennercruvinel-CCPlugins",
+      "displayName": "Brennercruvinel CCPlugins",
+      "skillCount": 0
+    },
+    {
+      "name": "ccplugins-awesome",
+      "displayName": "Ccplugins Awesome",
+      "skillCount": 0
+    },
+    {
+      "name": "chat2anyllm-awesome-plugins",
+      "displayName": "Chat2anyllm Awesome Plugins",
+      "skillCount": 0
+    },
+    {
+      "name": "chriswiles-claude-code-showcase",
+      "displayName": "Chriswiles Claude Code Showcase",
+      "skillCount": 0
+    },
+    {
+      "name": "diet103-infrastructure",
+      "displayName": "Diet103 Infrastructure",
+      "skillCount": 0
+    },
+    {
+      "name": "disler-hooks-mastery",
+      "displayName": "Disler Hooks Mastery",
+      "skillCount": 0
+    },
+    {
+      "name": "DustyWalker-marketplace",
+      "displayName": "DustyWalker Marketplace",
+      "skillCount": 0
+    },
+    {
+      "name": "get-shit-done",
+      "displayName": "Get Shit Done",
+      "skillCount": 0
+    },
+    {
+      "name": "gqy20-biology-plugins",
+      "displayName": "Gqy20 Biology Plugins",
+      "skillCount": 0
+    },
+    {
+      "name": "heilcheng-awesome-agent-skills",
+      "displayName": "Heilcheng Awesome Agent Skills",
+      "skillCount": 0
+    },
+    {
+      "name": "hesreallyhim-awesome",
+      "displayName": "Hesreallyhim Awesome",
+      "skillCount": 0
+    },
+    {
+      "name": "karanb192-awesome-claude-skills",
+      "displayName": "Karanb192 Awesome Claude Skills",
+      "skillCount": 0
+    },
+    {
+      "name": "lodetomasi-agents-claude-code",
+      "displayName": "Lodetomasi Agents Claude Code",
+      "skillCount": 0
+    },
+    {
+      "name": "millionco-expect",
+      "displayName": "Millionco Expect",
+      "skillCount": 0
+    },
+    {
+      "name": "mrgoonie-claudekit-skills",
+      "displayName": "Mrgoonie Claudekit Skills",
+      "skillCount": 0
+    },
+    {
+      "name": "numman-ali-openskills",
+      "displayName": "Numman Ali Openskills",
+      "skillCount": 0
+    },
+    {
+      "name": "piebald-lsps",
+      "displayName": "Piebald Lsps",
+      "skillCount": 0
+    },
+    {
+      "name": "quant-equity-research",
+      "displayName": "Quant Equity Research",
+      "skillCount": 0
+    },
+    {
+      "name": "quemsah-awesome",
+      "displayName": "Quemsah Awesome",
+      "skillCount": 0
+    },
+    {
+      "name": "rshah515-claude-code-subagents",
+      "displayName": "Rshah515 Claude Code Subagents",
+      "skillCount": 0
+    },
+    {
+      "name": "scopecraft-command",
+      "displayName": "Scopecraft Command",
+      "skillCount": 0
+    },
+    {
+      "name": "shanraisshan-best-practice",
+      "displayName": "Shanraisshan Best Practice",
+      "skillCount": 0
+    },
+    {
+      "name": "skillmatic-awesome-agent-skills",
+      "displayName": "Skillmatic Awesome Agent Skills",
+      "skillCount": 0
+    },
+    {
+      "name": "superpowers-marketplace",
+      "displayName": "Superpowers Marketplace",
+      "skillCount": 0
+    },
+    {
+      "name": "travisvn-awesome",
+      "displayName": "Travisvn Awesome",
+      "skillCount": 0
+    },
+    {
+      "name": "voltagent-agent-skills",
+      "displayName": "Voltagent Agent Skills",
+      "skillCount": 0
+    },
+    {
+      "name": "voltagent-subagents",
+      "displayName": "Voltagent Subagents",
+      "skillCount": 0
+    }
+  ]
+}

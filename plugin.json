@@ -1,0 +1,82 @@
+{
+  "name": "ultimate-claude-toolkit",
+  "version": "2.11.0",
+  "description": "Comprehensive Claude Code toolkit with 127 local skills, 86 specialized agents, and 108 marketplace repos for full-stack development across all platforms",
+  "author": "travisjneuman",
+  "repository": "https://github.com/travisjneuman/.claude",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "skills",
+    "agents",
+    "development",
+    "productivity",
+    "full-stack",
+    "mobile",
+    "desktop",
+    "web",
+    "design",
+    "business"
+  ],
+  "categories": [
+    "Development",
+    "Productivity",
+    "Design",
+    "Business"
+  ],
+  "components": {
+    "skills": {
+      "path": "skills/",
+      "count": 127,
+      "categories": [
+        "Platform Development",
+        "Creative Design",
+        "Business Strategy",
+        "Code Quality",
+        "Architecture"
+      ]
+    },
+    "agents": {
+      "path": "agents/",
+      "count": 86,
+      "categories": [
+        "Code Quality",
+        "Development",
+        "Architecture",
+        "Platform",
+        "Creative",
+        "Business"
+      ]
+    },
+    "commands": {
+      "path": "commands/",
+      "description": "Custom slash commands for workflows"
+    },
+    "rules": {
+      "path": "rules/",
+      "description": "Contextual guidelines and checklists"
+    },
+    "templates": {
+      "path": "templates/",
+      "description": "Project and task templates"
+    }
+  },
+  "installation": {
+    "type": "symlink",
+    "instructions": "See README.md for detailed installation"
+  },
+  "compatibility": {
+    "claude-code": ">=1.0.0"
+  },
+  "features": [
+    "127 local skills covering all development domains",
+    "86 specialized AI agents for focused assistance",
+    "108 marketplace repos with 13,700+ additional skills",
+    "Platform coverage: iOS, Android, Web, Desktop, PWA",
+    "Creative tools: Design, Video, Audio, Branding",
+    "Business guidance: Startup, Monetization, Strategy",
+    "Technical depth: GraphQL, Microservices, i18n, Real-time",
+    "Quality assurance: Testing, Security, Performance",
+    "Productivity workflows: GSD system, task management"
+  ]
+}
